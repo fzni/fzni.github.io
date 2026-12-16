@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynos — Your entire semester, organized offline.</title>
+    <meta
+      name="description"
+      content="Dynos is a fast, local-first personal LMS for university students on Windows. Manage timetables, tasks, attendance, GPA, and course files 100% offline."
+    />
+    <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Top Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <img src="./logo.svg" alt="Dynos logo" class="brand-logo" width="28" height="28" />
+          <span class="brand-name">Dynos</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#why-dynos" class="nav-link">Why Dynos</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#how-to-use" class="nav-link">How to Use</a>
+          <a
+            href="https://drive.google.com/uc?export=download&id=1VF2LMMdi-xl19ev-dFy8WA69kQe1b8Pq"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-primary btn-sm"
+            >Download</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="mono-spec">v1.0.0 • Windows 10/11 • 100% Offline</p>
+          <h1 class="hero-title">Your entire semester, organized offline.</h1>
+          <p class="hero-subtitle">
+            Dynos is a fast, local-first personal LMS for university students. Keep your weekly
+            timetable, assignments, attendance, GPA, and course materials in one quiet workspace on
+            your PC.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://drive.google.com/uc?export=download&id=1VF2LMMdi-xl19ev-dFy8WA69kQe1b8Pq"
+              target="_blank"
+              rel="noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              <svg class="win-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.5-1.2L21 3v8.5h-9.5V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.5 0H21V21l-9.5-1.3v-7.2Z" />
+              </svg>
+              <span>Download for Windows</span>
+            </a>
+            <p class="hero-meta mono-spec">Windows 10/11 (64-bit) • Free &amp; Offline</p>
+          </div>
+        </div>
+
+        <!-- Interactive App Showcase -->
+        <div class="showcase-shell">
+          <div class="showcase-bar">
+            <div class="showcase-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="showcase-tabs" role="tablist" aria-label="Dynos Preview Views">
+              <button
+                type="button"
+                class="tab-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-tab="timetable"
+              >
+                Weekly Timetable
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-tab="gallery"
+              >
+                Course Gallery
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-tab="focus"
+              >
+                Focus Mode
+              </button>
+            </div>
+            <span class="mono-spec showcase-tag">dynos-data.json</span>
+          </div>
+
+          <div class="showcase-body">
+            <!-- Tab 1: Weekly Timetable -->
+            <div class="tab-panel is-active" data-panel="timetable">
+              <div class="preview-header">
+                <div>
+                  <span class="preview-title">Study • F-26</span>
+                </div>
+                <span class="preview-upnext">
+                  <span class="dot-green"></span>
+                  Up Next: <strong>CS-401</strong> <span class="mono">09:00</span>
+                </span>
+              </div>
+              <div class="timetable-grid">
+                <div class="day-col">
+                  <div class="day-head"><span>Mon</span></div>
+                  <div class="tt-card accent-blue">
+                    <span class="mono tt-code">CS-401</span>
+                    <p class="tt-name">Distributed Systems</p>
+                    <span class="mono tt-time">09:00–10:30</span>
+                  </div>
+                  <div class="tt-card accent-amber">
+                    <span class="mono tt-code">ME-204</span>
+                    <p class="tt-name">Fluid Mechanics</p>
+                    <span class="mono tt-time">13:00–14:30</span>
+                  </div>
+                </div>
+                <div class="day-col">
+                  <div class="day-head"><span>Tue</span></div>
+                  <div class="tt-card accent-emerald">
+                    <span class="mono tt-code">CS-312</span>
+                    <p class="tt-name">Human-Computer Interaction</p>
+                    <span class="mono tt-time">11:00–12:30</span>
+                  </div>
+                </div>
+                <div class="day-col is-today">
+                  <div class="day-head">
+                    <span>Wed</span>
+                    <span class="today-badge">Today</span>
+                  </div>
+                  <div class="tt-card accent-blue">
+                    <span class="mono tt-code">CS-401</span>
+                    <p class="tt-name">Distributed Systems</p>
+                    <span class="mono tt-time">09:00–10:30</span>
+                  </div>
+                </div>
+                <div class="day-col">
+                  <div class="day-head"><span>Thu</span></div>
+                  <div class="tt-card accent-emerald">
+                    <span class="mono tt-code">CS-312</span>
+                    <p class="tt-name">Human-Computer Interaction</p>
+                    <span class="mono tt-time">11:00–12:30</span>
+                  </div>
+                </div>
+                <div class="day-col">
+                  <div class="day-head"><span>Fri</span></div>
+                  <div class="tt-card accent-violet">
+                    <span class="mono tt-code">MATH-301</span>
+                    <p class="tt-name">Linear Algebra &amp; Apps</p>
+                    <span class="mono tt-time">10:00–11:30</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Course Gallery -->
+            <div class="tab-panel" data-panel="gallery">
+              <div class="gallery-grid">
+                <article class="gallery-card">
+                  <div class="gallery-cover cover-slate"></div>
+                  <div class="gallery-meta">
+                    <h3>Distributed Systems</h3>
+                    <p class="mono">CS-401 · 3 Credits · Dr. Elena Vance</p>
+                  </div>
+                </article>
+                <article class="gallery-card">
+                  <div class="gallery-cover cover-emerald"></div>
+                  <div class="gallery-meta">
+                    <h3>Human-Computer Interaction</h3>
+                    <p class="mono">CS-312 · 3 Credits · Prof. Marcus Chen</p>
+                  </div>
+                </article>
+                <article class="gallery-card">
+                  <div class="gallery-cover cover-amber"></div>
+                  <div class="gallery-meta">
+                    <h3>Fluid Mechanics</h3>
+                    <p class="mono">ME-204 · 4 Credits · Dr. Tariq Mahmood</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Tab 3: Focus Mode -->
+            <div class="tab-panel" data-panel="focus">
+              <div class="focus-preview">
+                <div class="focus-ring">
+                  <svg viewBox="0 0 160 160" aria-hidden="true">
+                    <circle cx="80" cy="80" r="68" class="ring-track" />
+                    <circle cx="80" cy="80" r="68" class="ring-fill" />
+                  </svg>
+                  <div class="focus-time">
+                    <span class="mono">25:00</span>
+                    <small>Space to start</small>
+                  </div>
+                </div>
+                <div class="focus-task">
+                  <span class="mono">CS-401 · Distributed Systems</span>
+                  <h4>Read Raft Consensus Paper &amp; Summarize</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Dynos Section -->
+      <section id="why-dynos" class="section container">
+        <div class="section-head">
+          <p class="mono-spec">Why Dynos</p>
+          <h2>Built to stay out of your way.</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-col">
+            <span class="mono why-num">01</span>
+            <h3>100% Local &amp; Private</h3>
+            <p>
+              All courses, tasks, attendance logs, and PDFs live in a single local directory on your
+              PC. Zero accounts, zero telemetry, zero cloud lock-in.
+            </p>
+          </div>
+          <div class="why-col">
+            <span class="mono why-num">02</span>
+            <h3>Built for University Workflows</h3>
+            <p>
+              Multi-day timetables render automatically from one course record. Track 75% attendance
+              thresholds and credit-weighted semester GPA in one place.
+            </p>
+          </div>
+          <div class="why-col">
+            <span class="mono why-num">03</span>
+            <h3>Fast &amp; Distraction-Free</h3>
+            <p>
+              Jump anywhere with the <kbd>Ctrl+K</kbd> command palette, reschedule classes by
+              dragging across days, and lock in with the built-in Pomodoro focus mode.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Bento Grid -->
+      <section id="features" class="section container">
+        <div class="section-head">
+          <p class="mono-spec">Features</p>
+          <h2>Everything a semester requires.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide">
+            <span class="mono bento-tag">Schedule &amp; Views</span>
+            <h3>Weekly Timetable &amp; Gallery Views</h3>
+            <p>
+              Switch seamlessly between a Mon–Fri interactive timetable, 16:9 course cover gallery,
+              and a sortable course details table—with drag-and-drop rescheduling and 4-second Undo.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <span class="mono bento-tag">Assignments</span>
+            <h3>Task Kanban &amp; Slide-Over Inspector</h3>
+            <p>
+              Link tasks to courses, drag cards across To-Do, In Progress, and Done, and open any
+              task for subtasks, markdown notes, and screenshot/PDF drops.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <span class="mono bento-tag">Metrics</span>
+            <h3>Live Attendance &amp; Semester GPA</h3>
+            <p>
+              Log Present, Late, or Absent in one click with 75% warning alerts, and define weighted
+              Quizzes, Labs, Midterms, and Finals for live GPA calculation.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <span class="mono bento-tag">Documents</span>
+            <h3>Local PDF &amp; Cover Vault</h3>
+            <p>
+              Attach syllabi, slides, and covers directly to courses. Files are copied into Dynos's
+              local vault so links never break and open in your default Windows viewer.
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide">
+            <span class="mono bento-tag">Portability</span>
+            <h3>One-Click JSON Backup &amp; Restore</h3>
+            <p>
+              Every launch creates an automatic rotating backup (last 5 kept). Export or restore your
+              entire academic workspace as a clean <code class="mono">.json</code> file anytime.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- How to Use -->
+      <section id="how-to-use" class="section container">
+        <div class="section-head">
+          <p class="mono-spec">How to Use</p>
+          <h2>From download to organized in two minutes.</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="mono step-num">01</span>
+            <h3>Download &amp; Install on Windows</h3>
+            <p>
+              Run <code class="mono">Dynos Setup 1.0.0.exe</code> to install with Desktop and Start
+              Menu shortcuts.
+            </p>
+            <p class="smartscreen-note">
+              If Windows SmartScreen appears on first launch, click
+              <strong>More info → Run anyway</strong>.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="mono step-num">02</span>
+            <h3>Complete the Setup Wizard</h3>
+            <p>
+              Enter your name, degree program, current semester, and real courses to personalize
+              your workspace immediately.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="mono step-num">03</span>
+            <h3>Track Classes, Tasks &amp; Attendance</h3>
+            <p>
+              Drag sessions across days, sort tasks on the Kanban board, and press
+              <kbd>Ctrl+K</kbd> from anywhere to jump or quick-add.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="mono step-num">04</span>
+            <h3>Export Local Backups Anytime</h3>
+            <p>
+              Open <strong>Settings</strong> to export a <code class="mono">.json</code> snapshot of
+              your semester or restore on another Windows PC.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Download Callout Banner -->
+      <section id="download" class="section container">
+        <div class="download-banner">
+          <div>
+            <p class="mono-spec">v1.0.0 • Windows 10/11 (64-bit) • NSIS Installer</p>
+            <h2>Ready for a quieter semester?</h2>
+            <p class="banner-sub">
+              Download Dynos for Windows and keep your entire academic life local.
+            </p>
+          </div>
+          <a
+            href="https://drive.google.com/uc?export=download&id=1VF2LMMdi-xl19ev-dFy8WA69kQe1b8Pq"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-primary btn-lg"
+          >
+            <svg class="win-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.5-1.2L21 3v8.5h-9.5V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.5 0H21V21l-9.5-1.3v-7.2Z" />
+            </svg>
+            <span>Download for Windows</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimalist Footer / Credits -->
+    <footer class="footer container">
+      <div class="footer-left">
+        <img src="./logo.svg" alt="Dynos" class="footer-logo" width="22" height="22" />
+        <span>Dynos • Offline Personal LMS</span>
+      </div>
+
+      <div class="footer-right">
+        <span>Built by Fayez Afnan</span>
+        <!-- Replace the href below with your exact LinkedIn profile URL -->
+        <a
+          href="https://www.linkedin.com/in/flappy3d/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Fayez Afnan on LinkedIn"
+          class="linkedin-link"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
